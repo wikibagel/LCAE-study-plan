@@ -2,6 +2,28 @@
 
 For someone new to git and to building software. The running example is the first Python lab, `labs/week1_build.py`.
 
+## Watch along
+
+[![Git & GitHub Crash Course for Beginners, freeCodeCamp with Sumit Saha, about 1h20](https://img.youtube.com/vi/mAFoROnOfHs/hqdefault.jpg)](https://www.youtube.com/watch?v=mAFoROnOfHs)
+
+GitHub doesn't play embedded videos in markdown, so the thumbnail above links to the video. It builds up from `git init` to branching, merging, undoing changes and pull requests, which is the same ground as this page. Use the timestamps to jump to the part you need:
+
+| Workflow step | Video chapter |
+|---|---|
+| Setup: local vs remote | 5:41 Git Architecture, 14:41 `git init`, 18:05 `git clone` |
+| Code | 20:20 `git status`, 54:26 `git diff` |
+| Commit | 21:43 `git add`, 30:22 `git commit`, 39:50 `git log` |
+| Branch | 40:58 Git Branching Explained, 43:53 `git checkout` |
+| Push | 55:50 Push, Fetch and Pull, 57:18 `git push` |
+| Review and merge | 45:50 `git merge`, 47:43 Resolving Merge Conflicts, 1:16:48 Pull Requests and Collaboration |
+| When something goes wrong | 24:30 `git reset`, 1:00:24 `git restore`, 1:09:47 `git revert` |
+| Plan weeks 2 and 3 | 1:03:16 `git stash`, 1:12:18 `git rebase` |
+
+Two things to know before you watch:
+
+- The video uses `git checkout` to switch branches. This plan uses `git switch`, which does the same job with a clearer name.
+- The pull request chapter is short (about 3 minutes) and the video doesn't cover forking. For day-to-day branching and pull requests on GitHub itself, add freeCodeCamp's 31-minute [GitHub Basics Tutorial](https://www.youtube.com/watch?v=x0EYpi38Yp4): creating a repo, making a branch, and opening and merging a pull request.
+
 ## The idea in one picture
 
 ```
