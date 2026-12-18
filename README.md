@@ -1,0 +1,66 @@
+# LCAE Study Plan
+
+LangChain Certified Agent Engineer prep: 40 questions, 120 minutes, 28 to pass, semi-open-book (LangChain-owned sites only). Four domains at 25% each. Details in `materials/exam-guide-notes.md`, links in `materials/links.md`.
+
+## Approach
+
+- The exam is open-book on the docs, so train for fast lookup, not memorization. Know where each topic lives in docs.langchain.com and smith.langchain.com.
+- Everything is hands-on in a free LangSmith workspace. Build one small agent early and carry it through all four domains: build it, evaluate it, deploy it, monitor it.
+- Take the free practice exam first to find weak domains, then again at the end.
+
+## Plan (about 4 weeks, one domain per week; stretch or compress as needed)
+
+| Week | Domain | Course | Hands-on with the running agent | Exit check |
+|---|---|---|---|---|
+| 0 | Baseline | LCAE practice exam | Take it cold; note weak domains | Score per domain |
+| 1 | Build | Intro to LangChain (Python); Intro to Deep Agents | Build the same task with `create_agent` and with `deepagents`; add middleware; write an AGENTS.md and a SKILL.md; try a sandbox | Explain when to pick `create_agent` vs `deepagents`; list what middleware can hook |
+| 2 | Test | Improving Agents With Evals | Make a dataset from traces; write one code evaluator and one LLM-as-judge; run an experiment; add a failing example to the dataset | Say when code vs judge, online vs offline; read an experiment diff without overfitting |
+| 3 | Deploy | Building and Deploying Managed Agents; Intro to LangSmith Agent Server | Deploy to LangSmith Deployment; create a revision; exercise assistants, threads, runs; set secrets; add auth | Define graph / deployment / revision / assistant / thread / run from memory; authn vs authz; storage durability |
+| 4 | Monitor | Monitoring Production Agents | Group traces into threads; check cost attribution; set up Online Evals, an Insights run, and one alert | Online Evals vs Insights; where cost and sentiment show up |
+| 5 | Review | LCAE practice exam | Retake; reread weak areas; drill doc navigation under a timer | Practice score comfortably above 70% (28/40) |
+
+## Python labs
+
+One small support-FAQ agent (`labs/common.py`) carries through every week, so each lab builds on the last. Python 3.11+, managed with `uv`.
+
+| Week | Script | What it does |
+|---|---|---|
+| 1 Build | `labs/week1_build.py` | Same task with `create_agent` (middleware: dynamic prompt, tool-call limit, summarization) and `create_deep_agent`; commented hooks for AGENTS.md and SKILL.md |
+| 2 Test | `labs/week2_test.py` | Creates a dataset, a code evaluator and an LLM-as-judge evaluator, runs a LangSmith experiment |
+| 3 Deploy | `agent/graph.py`, `langgraph.json`, `labs/week3_deploy.py` | Graph entry point and config for LangSmith Deployment; SDK script exercising assistants, threads, runs |
+| 4 Monitor | `labs/week4_monitor.py` | Generates traces grouped into threads and totals tokens and cost; UI exercises for Online Evals, Insights, alerts |
+
+Each script ends with exercises. Write your answers in `notes/weekN.md`, which is also a good place to collect doc links for the open-book exam.
+
+Setup:
+
+```bash
+uv sync
+cp .env.example .env     # add LANGSMITH_API_KEY and a model (or NEBIUS_API_KEY + NEBIUS_MODEL)
+uv run python labs/week1_build.py
+uv run langgraph dev     # week 3 local test
+```
+
+## Optional Nebius lab slot (weeks 1 to 3)
+
+Nebius works best as a complement to LCAE, not a competitor. LCAE is the credential with breadth (build, test, deploy, monitor). Nebius's Agentic AI Builder is vendor-scoped to Token Factory and Tavily, so its main value here is a cheap, hosted, OpenAI-compatible backend to run your LangChain agents against, plus a low-stakes side credential for $1 while the early-bird price lasts. The overlap (agents, RAG, tool use, search) means the LCAE work covers most of it.
+
+- Join the Nebius AI Builder Program for credits.
+- Point the week 1 agent at a Token Factory model through its OpenAI-compatible endpoint (change base URL and API key in the OpenAI-style chat client); reuse that agent for evals in week 2.
+- Take the free Nebius Agentic AI Builder course; sit the $1 Agentic AI Builder and Agentic Web Search exams when convenient. Confirm the price at checkout, and note you must take an exam within 7 days of registering.
+- Priority: LCAE first. Nebius is extra practice and a side credential.
+
+## Exam day checklist
+
+- Register early; reschedule not within 48 hours of start
+- Join 15+ minutes early (10+ minutes late = no-show)
+- ID matches sign-up name; clear table; phone as second camera; webcam for 360-degree room scan
+- Log into LangSmith when the org invite arrives (about 2 hours before); if "no longer available", log out of SSO and use email or Google
+- No breaks, no notes, no web search; only the four allowed sites
+- One free resit is included; request the code through the Talview ticket
+
+## Open questions to check
+
+- The KB article says five free foundation courses; the exam page lists six. The guide names slightly different course titles (e.g. "Building Reliable Agents", "LangSmith Deployment Foundations") than the bundle. Treat the bundle as the working list and confirm against the PDF.
+- The guide does not say Python vs JS; the foundation course is Python.
+- Question style is unpublished, so the practice exam is the best preview.

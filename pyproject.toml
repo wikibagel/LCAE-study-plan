@@ -1,0 +1,13 @@
+[project]
+name = "lcae-prep"
+version = "0.1.0"
+description = "Hands-on Python labs for the LangChain Certified Agent Engineer (LCAE) exam"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain",
+    "langchain-openai",
+    "deepagents",
+    "langsmith",
+    "langgraph-cli[inmem]",
+    "python-dotenv",
+]
