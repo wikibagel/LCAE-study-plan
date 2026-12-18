@@ -43,6 +43,8 @@ uv run langgraph dev     # week 3 local test
 
 ## Git in the terminal
 
+New to git? Read `guides/sdlc-git-workflow.md` first: it walks the whole development loop on the week 1 lab.
+
 Each Python lab gets its own branch, and each week adds one git skill, all from the terminal (`gh` for pull requests is optional). Week 3 deploys from a repo, so this repo is the thing you ship. Record commands and what they did in `notes/git.md`.
 
 | Week | Branch | Git skills | Practice |
