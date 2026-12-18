@@ -80,6 +80,12 @@ Nebius works best as a complement to LCAE, not a competitor. LCAE is the credent
 - Take the free Nebius Agentic AI Builder course; sit the $1 Agentic AI Builder and Agentic Web Search exams when convenient. Confirm the price at checkout, and note you must take an exam within 7 days of registering.
 - Priority: LCAE first. Nebius is extra practice and a side credential.
 
+## Claude Academy (free)
+
+[Claude Academy](https://academy.claude.com/) is Anthropic's free, self-paced course platform (hosted on Skilljar). It needs only a free account, and each course you finish earns a certificate of completion with a public verify link. You can download it or share it on LinkedIn.
+
+It pairs well with this plan: [Building with the Claude API](https://anthropic.skilljar.com/) and Introduction to Model Context Protocol cover the same agent and tool-use ideas from the Claude side, and a short blog post on each course is an easy way to show you finished it. These are completion badges, not the Claude Certified Architect credential (see the next section).
+
 ## Certifications that extend this plan
 
 LCAE comes first. These build on what the plan teaches. Prices are USD list prices seen in December 2026; confirm at checkout, since vendors change them.
