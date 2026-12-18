@@ -5,6 +5,7 @@ A hands-on study plan for the LangChain Certified Agent Engineer (LCAE) exam. It
 Start here:
 
 - [Pythonic Essentials](guides/pythonic-essentials.md): a practical Python primer to read before week 1
+- [uv: Python projects without the global-install wall](guides/uv.md): why `pip install` gets rejected on Linux and how uv replaces the old tools
 - [The software development lifecycle as the simplest git workflow](guides/sdlc-git-workflow.md): a git primer with a video, built on the week 1 lab
 
 ## About the exam
@@ -30,7 +31,7 @@ LCAE has 40 questions in 120 minutes, 28 to pass, and is semi-open-book (LangCha
 
 ## Python labs
 
-One small support-FAQ agent ([`labs/common.py`](labs/common.py)) carries through every week, so each lab builds on the last. Python 3.11+, managed with `uv`. New to Python? Read [Pythonic Essentials](guides/pythonic-essentials.md) before week 1.
+One small support-FAQ agent ([`labs/common.py`](labs/common.py)) carries through every week, so each lab builds on the last. Python 3.11+, managed with `uv`. New to Python? Read [Pythonic Essentials](guides/pythonic-essentials.md) before week 1, and the [uv guide](guides/uv.md) for how the setup below works.
 
 | Week | Script | What it does |
 |---|---|---|
