@@ -1,6 +1,15 @@
 # LCAE Study Plan
 
-LangChain Certified Agent Engineer prep: 40 questions, 120 minutes, 28 to pass, semi-open-book (LangChain-owned sites only). Four domains at 25% each. Details in `materials/exam-guide-notes.md`, links in `materials/links.md`.
+A hands-on study plan for the LangChain Certified Agent Engineer (LCAE) exam. It follows the exam's four domains (build, test, deploy, monitor) with a Python lab each week, and it also teaches the two skills that work needs: **Python**, through a primer and the labs, and **git**, through a terminal-based track that runs alongside them. By the end you will have prepared for the exam, built and evaluated a small agent, and shipped it from a repo you managed yourself.
+
+Start here:
+
+- [Pythonic Essentials](guides/pythonic-essentials.md): a practical Python primer to read before week 1
+- [The software development lifecycle as the simplest git workflow](guides/sdlc-git-workflow.md): a git primer with a video, built on the week 1 lab
+
+## About the exam
+
+LCAE has 40 questions in 120 minutes, 28 to pass, and is semi-open-book (LangChain-owned sites only). Four domains at 25% each. Details in [exam guide notes](materials/exam-guide-notes.md), links in [links](materials/links.md).
 
 ## Approach
 
@@ -21,16 +30,16 @@ LangChain Certified Agent Engineer prep: 40 questions, 120 minutes, 28 to pass, 
 
 ## Python labs
 
-One small support-FAQ agent (`labs/common.py`) carries through every week, so each lab builds on the last. Python 3.11+, managed with `uv`.
+One small support-FAQ agent ([`labs/common.py`](labs/common.py)) carries through every week, so each lab builds on the last. Python 3.11+, managed with `uv`. New to Python? Read [Pythonic Essentials](guides/pythonic-essentials.md) before week 1.
 
 | Week | Script | What it does |
 |---|---|---|
-| 1 Build | `labs/week1_build.py` | Same task with `create_agent` (middleware: dynamic prompt, tool-call limit, summarization) and `create_deep_agent`; commented hooks for AGENTS.md and SKILL.md |
-| 2 Test | `labs/week2_test.py` | Creates a dataset, a code evaluator and an LLM-as-judge evaluator, runs a LangSmith experiment |
-| 3 Deploy | `agent/graph.py`, `langgraph.json`, `labs/week3_deploy.py` | Graph entry point and config for LangSmith Deployment; SDK script exercising assistants, threads, runs |
-| 4 Monitor | `labs/week4_monitor.py` | Generates traces grouped into threads and totals tokens and cost; UI exercises for Online Evals, Insights, alerts |
+| 1 Build | [`labs/week1_build.py`](labs/week1_build.py) | Same task with `create_agent` (middleware: dynamic prompt, tool-call limit, summarization) and `create_deep_agent`; commented hooks for AGENTS.md and SKILL.md |
+| 2 Test | [`labs/week2_test.py`](labs/week2_test.py) | Creates a dataset, a code evaluator and an LLM-as-judge evaluator, runs a LangSmith experiment |
+| 3 Deploy | [`agent/graph.py`](agent/graph.py), [`langgraph.json`](langgraph.json), [`labs/week3_deploy.py`](labs/week3_deploy.py) | Graph entry point and config for LangSmith Deployment; SDK script exercising assistants, threads, runs |
+| 4 Monitor | [`labs/week4_monitor.py`](labs/week4_monitor.py) | Generates traces grouped into threads and totals tokens and cost; UI exercises for Online Evals, Insights, alerts |
 
-Each script ends with exercises. Write your answers in `notes/weekN.md`, which is also a good place to collect doc links for the open-book exam.
+Each script ends with exercises. Write your answers in the matching file under [`notes/`](notes/) (`week1.md` and so on), which is also a good place to collect doc links for the open-book exam.
 
 Setup:
 
@@ -43,9 +52,9 @@ uv run langgraph dev     # week 3 local test
 
 ## Git in the terminal
 
-New to git? Read `guides/sdlc-git-workflow.md` first: it walks the whole development loop on the week 1 lab.
+New to git? Read [the SDLC git workflow guide](guides/sdlc-git-workflow.md) first: it walks the whole development loop on the week 1 lab.
 
-Each Python lab gets its own branch, and each week adds one git skill, all from the terminal (`gh` for pull requests is optional). Week 3 deploys from a repo, so this repo is the thing you ship. Record commands and what they did in `notes/git.md`.
+Each Python lab gets its own branch, and each week adds one git skill, all from the terminal (`gh` for pull requests is optional). Week 3 deploys from a repo, so this repo is the thing you ship. Record commands and what they did in [`notes/git.md`](notes/git.md).
 
 | Week | Branch | Git skills | Practice |
 |---|---|---|---|
