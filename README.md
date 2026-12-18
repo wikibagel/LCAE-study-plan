@@ -41,6 +41,21 @@ uv run python labs/week1_build.py
 uv run langgraph dev     # week 3 local test
 ```
 
+## Git in the terminal
+
+Each Python lab gets its own branch, and each week adds one git skill, all from the terminal (`gh` for pull requests is optional). Week 3 deploys from a repo, so this repo is the thing you ship. Record commands and what they did in `notes/git.md`.
+
+| Week | Branch | Git skills | Practice |
+|---|---|---|---|
+| 0 | `main` | `git config`, `status`, `add`, `commit`, `log`, `diff`; `.gitignore` | Commit the baseline score in `notes/week0.md`; check `.env` never shows in `git status` |
+| 1 | `week1-build` | `git switch -c`, small commits, `restore`, `diff --staged`, merge with `--no-ff`, delete a merged branch | One commit per lab step (basic agent, deep agent, middleware); merge when done |
+| 2 | `week2-test` | `push -u`, pull requests (`gh pr create`), `stash`, `rebase`, resolving a conflict | Edit the same prompt line on `main` and on the branch, then rebase and resolve it |
+| 3 | `week3-deploy` | `log --oneline --graph`, `commit --amend`, `reset` (soft vs mixed), `revert`, `reflog`, `tag` | Break the graph on purpose, undo it three ways, tag the deployed commit |
+| 4 | `week4-monitor` | `bisect`, `blame`, `cherry-pick`, `rm --cached`, `worktree` | Use `bisect` to find the commit that broke a lab; remove an accidentally staged file |
+| 5 | `main` | Clean history, release tag | Write a changelog from `git log`; tag `v1.0` |
+
+Habits to keep: small commits with imperative messages, `git status` before every commit, never commit `.env`, and read `git diff` before `git add`.
+
 ## Optional Nebius lab slot (weeks 1 to 3)
 
 Nebius works best as a complement to LCAE, not a competitor. LCAE is the credential with breadth (build, test, deploy, monitor). Nebius's Agentic AI Builder is vendor-scoped to Token Factory and Tavily, so its main value here is a cheap, hosted, OpenAI-compatible backend to run your LangChain agents against, plus a low-stakes side credential for $1 while the early-bird price lasts. The overlap (agents, RAG, tool use, search) means the LCAE work covers most of it.
