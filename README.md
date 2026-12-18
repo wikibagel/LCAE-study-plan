@@ -4,13 +4,14 @@ A hands-on study plan for the LangChain Certified Agent Engineer (LCAE) exam. It
 
 Start here:
 
+- [LCAE exam page](https://academy.langchain.com/pages/certifications-lcae): registration, the exam guide, the free practice exam and the prerequisite courses
 - [Pythonic Essentials](guides/pythonic-essentials.md): a practical Python primer to read before week 1
 - [uv: Python projects without the global-install wall](guides/uv.md): why `pip install` gets rejected on Linux and how uv replaces the old tools
 - [The software development lifecycle as the simplest git workflow](guides/sdlc-git-workflow.md): a git primer with a video, built on the week 1 lab
 
 ## About the exam
 
-LCAE has 40 questions in 120 minutes, 28 to pass, and is semi-open-book (LangChain-owned sites only). Four domains at 25% each. Details in [exam guide notes](materials/exam-guide-notes.md), links in [links](materials/links.md).
+The [LangChain Certified Agent Engineer exam](https://academy.langchain.com/pages/certifications-lcae) has 40 questions in 120 minutes, 28 to pass, and is semi-open-book (LangChain-owned sites only). Four domains at 25% each. Details in [exam guide notes](materials/exam-guide-notes.md), links in [links](materials/links.md).
 
 ## Approach
 
