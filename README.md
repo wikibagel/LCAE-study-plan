@@ -80,6 +80,27 @@ Nebius works best as a complement to LCAE, not a competitor. LCAE is the credent
 - Take the free Nebius Agentic AI Builder course; sit the $1 Agentic AI Builder and Agentic Web Search exams when convenient. Confirm the price at checkout, and note you must take an exam within 7 days of registering.
 - Priority: LCAE first. Nebius is extra practice and a side credential.
 
+## Certifications that extend this plan
+
+LCAE comes first. These build on what the plan teaches. Prices are USD list prices seen in December 2026; confirm at checkout, since vendors change them.
+
+| Certification | Extends | Cost | Format |
+|---|---|---|---|
+| [GitHub Foundations (GH-900)](https://learn.microsoft.com/en-us/credentials/certifications/github-foundations) | The git track and the SDLC guide | $99 | About 100 minutes, 700 to pass, closed-book; a free voucher comes with the GitHub Student Developer Pack |
+| [GitHub Actions (GH-200)](https://learn.microsoft.com/credentials/certifications/github-actions) | Week 3 deployment: CI/CD workflows | $99 | 100 minutes, about 70 questions, 700 to pass; intermediate level |
+| [PCEP](https://pythoninstitute.org/pcep) | Pythonic Essentials and the labs | About $59 to $69 | 30 questions, 40 minutes, 70% to pass |
+| [PCAP](https://pythoninstitute.org/pcap) | Python depth: modules, exceptions, OOP, I/O, testing | About $295 ($325 through Pearson VUE) | 42 questions, 65 minutes, 72% to pass; valid 5 years |
+| [AWS Certified AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner) | AI, ML and generative AI breadth beyond LangChain | $100 | 65 questions, 90 minutes; no coding |
+| [Azure AI Fundamentals (AI-901)](https://learn.microsoft.com/certifications/azure-ai-fundamentals) | The same breadth, Microsoft flavour | About $99 (AI-900's price; confirm for AI-901) | AI-901 replaced AI-900 on June 30, 2026, so avoid old AI-900 study material |
+| [Claude Certified Architect, Foundations](https://anthropic-partners.skilljar.com/page/faq-certifications) | Building agents with Claude | $125 | 60 questions, 120 minutes; may require working at a Claude Partner Network organization, so read the FAQ first |
+
+How to pick:
+
+- **Closest to LCAE in price and most aligned with this plan:** GH-900 and GH-200, both $99. They cover the git track and the deploy domain's CI/CD side.
+- **Python:** PCEP is the cheap entry point. PCAP is the credible Python credential, but it costs about three times LCAE. Nothing near $99 matches its depth.
+- **AI breadth:** the AWS AI Practitioner at $100 is the nearest in price.
+- **Order:** one at a time, LCAE first. The Nebius exams (see above) cost $1 while the early-bird offer lasts and can slot in anywhere.
+
 ## Exam day checklist
 
 - Register early; reschedule not within 48 hours of start
