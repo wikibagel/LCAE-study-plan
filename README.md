@@ -82,9 +82,7 @@ Nebius works best as a complement to LCAE, not a competitor. LCAE is the credent
 
 ## Claude Academy (free)
 
-[Claude Academy](https://academy.claude.com/) is Anthropic's free, self-paced course site (it replaced the old anthropic.skilljar.com site in August 2026). It needs only a free Claude account. Pass a course's quizzes and you earn a completion badge with a PDF, a LinkedIn share button and a public verify link; most courses award one. If you earned certificates on the old Skilljar site, you can import them using the same email address.
-
-It pairs well with this plan: [Building with the Claude API](https://academy.claude.com/) and Introduction to Model Context Protocol cover the same agent and tool-use ideas from the Claude side, and a short blog post on each course is an easy way to show you finished it. These are completion badges, not the Claude Certified Architect credential (see the next section).
+[Claude Academy](https://academy.claude.com/) is Anthropic's free course site. Finish a course and you earn a completion badge you can download or share on LinkedIn. Building with the Claude API and Introduction to Model Context Protocol pair well with this plan. These are completion badges, not the Claude Certified Architect credential (see the next section).
 
 ## Certifications that extend this plan
 
