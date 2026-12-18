@@ -92,7 +92,7 @@ LCAE comes first. These build on what the plan teaches. Prices are USD list pric
 | [PCAP](https://pythoninstitute.org/pcap) | Python depth: modules, exceptions, OOP, I/O, testing | About $295 ($325 through Pearson VUE) | 42 questions, 65 minutes, 72% to pass; valid 5 years |
 | [AWS Certified AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner) | AI, ML and generative AI breadth beyond LangChain | $100 | 65 questions, 90 minutes; no coding |
 | [Azure AI Fundamentals (AI-901)](https://learn.microsoft.com/certifications/azure-ai-fundamentals) | The same breadth, Microsoft flavour | About $99 (AI-900's price; confirm for AI-901) | AI-901 replaced AI-900 on June 30, 2026, so avoid old AI-900 study material |
-| [Claude Certified Architect, Foundations](https://anthropic-partners.skilljar.com/page/faq-certifications) | Building agents with Claude | $125 | 60 questions, 120 minutes; may require working at a Claude Partner Network organization, so read the FAQ first |
+| [Claude Certified Architect, Foundations](https://anthropic-partners.skilljar.com/page/faq-certifications) | Building agents with Claude | $125 | 60 questions, 120 minutes; may require working at a Claude Partner Network organization, so read the FAQ first. Interview question to ask: "Are you part of the Claude Partner Network, and would that make me eligible for the Claude Certified Architect exam?" |
 
 How to pick:
 
