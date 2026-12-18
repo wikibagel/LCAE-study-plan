@@ -54,6 +54,8 @@ Each Python lab gets its own branch, and each week adds one git skill, all from 
 | 4 | `week4-monitor` | `bisect`, `blame`, `cherry-pick`, `rm --cached`, `worktree` | Use `bisect` to find the commit that broke a lab; remove an accidentally staged file |
 | 5 | `main` | Clean history, release tag | Write a changelog from `git log`; tag `v1.0` |
 
+**Week 5: from `git` to `gh`.** `git` is the core skill and works with any host. `gh` is GitHub's CLI layered on top: it handles pull requests, issues and Actions runs without the browser. Once the git basics feel natural, switch the GitHub chores to `gh`: `gh auth login`, `gh repo view`, `gh pr create`, `gh pr list`, `gh pr checkout`, `gh pr merge`, `gh issue create`, `gh run watch`. Open and merge a PR for each week's branch that way, and log the commands in `notes/git.md`.
+
 Habits to keep: small commits with imperative messages, `git status` before every commit, never commit `.env`, and read `git diff` before `git add`.
 
 ## Optional Nebius lab slot (weeks 1 to 3)
